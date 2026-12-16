@@ -15,9 +15,9 @@ I build **foundation models** and **agentic LLM systems** for structured, scient
 **Agentic Post-Training** · **Agent Harnesses & Skills** · **LLM Safety** · **Scientific Foundation Models** · **Numerical LLM Interfaces**
 </div>
 
-Defu Cao /dəfu: tsaʊ/ is a Ph.D. candidate in the [Thomas Lord Department of Computer Science](https://www.cs.usc.edu/) at the [University of Southern California](https://homeadmin.usc.edu/www/), working with [Prof. Yan Liu](https://viterbi-web.usc.edu/~liu32/) at the USC [Melady Lab](https://melady.usc.edu). He is also working closely with [Prof. Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/) and [Prof. Angela Zhou](https://angelamzhou.github.io/) from USC Marshall Data Sciences and Operations. Prior, he earned his Master's Degree at the School of EECS [Peking University](https://english.pku.edu.cn/).
+Defu Cao /dəfu: tsaʊ/ is a Senior Research Scientist at [Salesforce AI Research](https://www.salesforceairesearch.com/). He earned his Ph.D. in Computer Science from the [Thomas Lord Department of Computer Science](https://www.cs.usc.edu/) at the [University of Southern California](https://homeadmin.usc.edu/www/) in 2026, advised by [Prof. Yan Liu](https://viterbi-web.usc.edu/~liu32/) at the USC [Melady Lab](https://melady.usc.edu), where he also worked closely with [Prof. Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/) and [Prof. Angela Zhou](https://angelamzhou.github.io/) from USC Marshall Data Sciences and Operations. Prior to USC, he earned his Master's Degree at the School of EECS [Peking University](https://english.pku.edu.cn/).
 
-He has been fortunate to work as a visiting scholar with [Prof. Yisong Yue](http://www.yisongyue.com/) at the [California Institute of Technology](https://www.caltech.edu/) (2025), focusing on multimodal foundation models and LLM infrastructure, and [Prof. Kun Zhang](https://www.andrew.cmu.edu/user/kunz1/) at [MBZUAI](https://mbzuai.ac.ae/research/) (2023), focusing on causal inference and causal discovery.
+During his Ph.D., he worked as a Visiting Student Researcher with [Prof. Yisong Yue](http://www.yisongyue.com/) at the [California Institute of Technology](https://www.caltech.edu/) (August–September 2025 and November 2025–May 2026), focusing on multimodal foundation models and LLM infrastructure, and with [Prof. Kun Zhang](https://www.andrew.cmu.edu/user/kunz1/) at [MBZUAI](https://mbzuai.ac.ae/research/) (2023), focusing on causal inference and causal discovery.
 
 
 Cao's research focuses on foundation models for structured and scientific data, agentic post-training systems, and LLM safety. Time series and scientific signals are a major application domain, but the broader goal is to build models and agent harnesses that can represent complex numerical structure, compose tools and reusable skills, reason with evidence, interact with humans, and remain reliable under distribution shift, physical constraints, privacy risks, and high-stakes deployment.
@@ -43,7 +43,7 @@ He has published his research in top conference proceedings including NeurIPS, I
 | **LLM safety** | Query-agnostic attacks on LLM-based retrieval and memory leakage in multi-agent systems. |
 | **Foundation models** | TEMPO, ClimateLLM, TimeDiT, and PINFDiT for structured, scientific, and physics-constrained data. |
 | **Journal impact** | 🏆 "When Physics Meets Machine Learning" ranked #1 in *Machine Learning for Computational Science and Engineering*'s "Top 10 Downloaded Articles in 2025". |
-| **Impact** | 4,000+ citations across 30+ publications; invited talks at Caltech, Rice, UBC, UCSD, DataDog AI Research Lab, and Peking University; invited workshop presentation at Google; Best RA Award 2024 in the USC CS Department. |
+| **Impact** | 5,200+ citations across 30+ publications; invited talks at Caltech, Rice, UBC, UCSD, DataDog AI Research Lab, and Peking University; invited workshop presentation at Google; Best RA Award 2024 in the USC CS Department. |
 
 ## Recent News (2025-2026)
 - 09/2026: Our paper "ViRuleEval: Interpretable Neuro-Symbolic Evaluation of Text-to-Video Generative Models" was accepted by IEEE AIHCIR 2026!
@@ -115,7 +115,7 @@ He has published his research in top conference proceedings including NeurIPS, I
 
 ## Internships & Research Experience
 
-- **Summer 2025**: Visiting Scholar at [California Institute of Technology](https://www.caltech.edu/), working with [Prof. Yisong Yue](http://www.yisongyue.com/)
+- **Aug–Sep 2025 & Nov 2025–May 2026**: Visiting Student Researcher at [California Institute of Technology](https://www.caltech.edu/), working with [Prof. Yisong Yue](http://www.yisongyue.com/)
 - **2024-2025**: Contributor to [Humanity Unleashed](https://humun.org)'s open-source cooperative AI policymaking platform; helped lead the pretraining track for the foundation-model component.
 - **Summer 2024**: Quantitative Researcher  at [Cubist Systematic Strategies](https://point72.com/cubist/)
 - **Summer 2023**: Research Assistant at [MBZUAI](https://mbzuai.ac.ae/research/), working with [Prof. Kun Zhang](https://www.andrew.cmu.edu/user/kunz1/) and [Prof. Biwei Huang](https://biweihuang.com/) on causality
